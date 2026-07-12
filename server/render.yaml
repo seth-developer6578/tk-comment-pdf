@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: tk-comment-pdf-api
+    env: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 20.x
+      - key: TIKTOK_SOURCE
+        value: api
+      - key: RAPIDAPI_KEY
+        sync: false  # Set in Render dashboard
+      - key: RAPIDAPI_HOST
+        value: scraptik.p.rapidapi.com
+      - key: RAPIDAPI_PROVIDER
+        value: scraptik
